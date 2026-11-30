@@ -1,7 +1,7 @@
 ! Title: Hide Atlassian AI Features
 ! Description: Hides Atlassian's AI features across Jira and Confluence
-! Version: 2026.11.17
-! Last modified: 2026-11.17 10:30
+! Version: 2026.11.30
+! Last modified: 2026-11.30 14:00
 ! Expires: 1 day
 ! Homepage: https://github.com/mlmiltcheva/atlassian-ai-filter
 ! License: https://github.com/mlmiltcheva/atlassian-ai-filter/blob/main/LICENSE.md
@@ -35,7 +35,7 @@ atlassian.net##fieldset > div:has(button[data-testid="field-status.work-item"])
 atlassian.net##div[role="presentation"]:has([data-vc="automation-menu-button"])
 atlassian.net##div[data-testid="add-linked-issues.ai-suggestions-slot"]
 atlassian.net##span[class="acronym-highlight"]:remove-attr("style")
-atlassian.net##span[class="acronym-highlight"]:style(pointer-events: none)
+atlassian.net##span[class="acronym-highlight"]:style(pointer-events: none)atlassian.net##button[data-testid="software-context-menu.ui.context-menu-inner.context-menu-node.context-menu-item.context-menu-item"]:has(span:has-text("Add agent")):nth-ancestor(1)
 
 ! Jira (Old Experience)
 atlassian.net##button:has(span:has-text("Summarize work item"))
